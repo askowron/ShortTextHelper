@@ -12,7 +12,7 @@ The project is a classic MSBuild project, so `dotnet build` is not the intended 
 
 ```powershell
 # from the solution root
-& "$(& "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -find MSBuild\**\Bin\MSBuild.exe)" ShortTextHelper.sln /p:Configuration=Debug
+& "$(& "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -prerelease -find MSBuild\**\Bin\MSBuild.exe)" ShortTextHelper.sln /p:Configuration=Debug
 .\ShortTextHelper\bin\Debug\ShortTextHelper.exe
 ```
 

@@ -43,7 +43,7 @@ Snippets and settings are stored in `%APPDATA%\ShortTextHelper\storage.xml`. Cha
 The project is a classic (non-SDK) MSBuild project, so build it with Visual Studio or its MSBuild rather than `dotnet build`:
 
 ```powershell
-& "$(& "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -find MSBuild\**\Bin\MSBuild.exe)" ShortTextHelper.sln /p:Configuration=Release
+& "$(& "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -prerelease -find MSBuild\**\Bin\MSBuild.exe)" ShortTextHelper.sln /p:Configuration=Release
 .\ShortTextHelper\bin\Release\ShortTextHelper.exe
 ```
 
