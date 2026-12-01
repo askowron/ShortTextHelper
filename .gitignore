@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Installer build output
+installer/build/
+installer/out/
+
+# Signing keys (ClickOnce)
+*.pfx
